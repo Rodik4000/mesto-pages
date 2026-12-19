@@ -9,7 +9,7 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <title>Mesto</title>
     <link rel="icon" type="image/svg+xml" href="./assets/favicon-D7gb0qot.svg" />
-    <script type="module" crossorigin src="./assets/index-LjQels_T.js"></script>
+    <script type="module" crossorigin src="./assets/index-ZrRrfQNB.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-BbEwWbNa.css">
   </head>
   <body class="page">
@@ -17,7 +17,7 @@
       <header class="header page__section">
         <img
           src="./assets/logo-C_QQpFK1.svg"
-          alt="Логотип проекта место"
+          alt="Логотип проекта Mesto"
           class="logo header__logo"
           role="button" tabindex="0" aria-label="Статистика пользователей"
         />
@@ -26,12 +26,11 @@
         <section class="profile page__section">
           <button type="button" aria-label="Обновить аватар"
             class="profile__image"
-            style="background-image: url('./assets/avatar-jDl9RI_U.jpg')"
           ></button>
           <div class="profile__info">
-            <h1 class="profile__title">Жак-Ив Кусто</h1>
+            <h1 class="profile__title"></h1>
             <button class="profile__edit-button" aria-label="Редактировать профиль" type="button"></button>
-            <p class="profile__description">Исследователь океана</p>
+            <p class="profile__description"></p>
           </div>
           <button class="profile__add-button" aria-label="Добавить место" type="button"></button>
         </section>
@@ -151,6 +150,7 @@
                 type="url"
                 name="user-avatar"
                 id="user-avatar"
+                autocomplete="off"
                 class="popup__input popup__input_type_avatar"
                 placeholder="Ссылка на изображение"
                 required
@@ -183,21 +183,8 @@
           <button type="button" class="popup__close" aria-label="Закрыть"></button>
           <h3 class="popup__title">Статистика пользователей</h3>
           <dl class="popup__info"></dl>
-          <h4 class="popup__text">Все пользователи</h4>
+          <h4 class="popup__text">Все пользователи:</h4>
           <ul class="popup__list"></ul>
-        </div>
-      </div>
-      <p id="status" role="status" style="text-align:center"></p>
-      <div class="popup popup_type_access">
-        <div class="popup__content">
-          <button type="button" class="popup__close" aria-label="Закрыть"></button>
-          <h3 class="popup__title">Подключение к Mesto</h3>
-          <form id="access" autocomplete="off">
-            <label>Личный токен группы apf-cohort-203
-              <input class="popup__input" type="password" name="token" autocomplete="off" required />
-            </label>
-            <button class="popup__button" type="submit">Подключиться</button>
-          </form>
         </div>
       </div>
     </div>
